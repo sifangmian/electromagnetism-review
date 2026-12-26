@@ -1,0 +1,12 @@
+# OS & Explorer junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary & Office lock files
+*.tmp
+*.bak
+~$*
+
+# Original archive (>100 MB GitHub file size limit; all 7 PDFs already extracted in 教材/)
+电磁学.zip
